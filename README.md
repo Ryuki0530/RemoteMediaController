@@ -24,7 +24,7 @@
 ### サーバー側 (操作される側のUbuntu)
 サーバー側のUbuntuで以下のコマンドを実行して、`ubuntu-media-server` バイナリをインストールします。
 ```bash
-sudo apt install ＝＝＝＝＝＝＝＝＝
+sudo apt install https://github.com/Ryuki0530/RemoteMediaController/releases/download/v1.0.0/ubuntu-media-server.deb
 ```
 
 ### クライアント側 (操作する側のUbuntu)
