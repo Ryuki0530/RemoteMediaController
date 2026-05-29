@@ -21,11 +21,17 @@
 
 ## インストール方法
 
-### サーバー側 (操作される側のUbuntu)
-サーバー側のUbuntuで以下のコマンドを実行して、`ubuntu-media-server` バイナリをインストールします。
+### サーバー側のインストール方法
+端末（ターミナル）を開き、以下のコマンドを順番に実行してください。
+
 ```bash
-sudo apt install https://github.com/Ryuki0530/RemoteMediaController/releases/download/v1.0.0/ubuntu-media-server.deb
+# 1. パッケージファイルをダウンロード
+curl -L -O https://github.com/Ryuki0530/RemoteMediaController/releases/download/v1.0.0/ubuntu-media-server.deb
+
+# 2. 依存関係を含めてインストール
+sudo apt install ./ubuntu-media-server.deb
 ```
+
 
 ### クライアント側 (操作する側のUbuntu)
 `dist/ubuntu-media-client` バイナリをそのまま実行したいUbuntuへコピーするだけで動作します。追加のインストールは不要です。
